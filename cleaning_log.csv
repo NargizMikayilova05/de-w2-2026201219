@@ -1,0 +1,5 @@
+addım,əvvəl_sətir,sonra_sətir,səbəb
+Customer duplicates,2237,2219,Exact duplicate rows removed
+Order duplicates,61572,61219,Exact duplicate rows removed
+Invalid and extreme amounts,61219,60106,Negative and upper 1 percent amounts excluded
+Invalid dates,60106,60001,Invalid and future dates excluded
